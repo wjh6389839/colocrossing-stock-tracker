@@ -1,6 +1,6 @@
 # 🖥️ ColoCrossing 特惠 VPS (< $15/年) 库存监控
 
-- **最后检查时间（北京时间）**：`2026-12-26 02:39:09`
+- **最后检查时间（北京时间）**：`2026-12-26 07:52:32`
 - **监控目标**：[ColoCrossing 特别优惠页](https://cloud.colocrossing.com/index.php?rp=%2Fstore%2Fspecials&language=chinese)（年付 < `$15.00 USD`）
 
 ## 📊 今日最新状态
@@ -31,23 +31,23 @@
 
 | 检查时间 (北京时间) | 套餐名称 | 年付价格 | 库存状态 |
 | :--- | :--- | :--- | :--- |
+| `2026-12-26 07:52:32` | Black Friday 12GB RAM VPS (2025) | $12.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Black Friday 8GB RAM VPS (2025) | $9.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Black Friday Megathread 1GB RAM VPS 2026 | $14.22/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Black Friday 1GB RAM VPS (2025) | $11.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Singles Day 1GB RAM Special ZP | $11.11/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Singles Day 1GB RAM Special VPSXXS | $11.11/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Singles Day 1GB RAM Special VPSJYZ30 | $11.11/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Special 1GB RAM VPSXXS | $10.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | LEB/LET 1GB RAM Special | $10.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Special 1GB RAM VPSJYZ30 | $10.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Singles Day 1GB RAM Special | $11.11/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | VPSXXS 1GB RAM Special | $11.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | Fall 1GB RAM Special | $11.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | 1GB RAM Summer Special | $11.00/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | VPSJYZ 1GB RAM Special | $11.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | ZP 1GB RAM Special | $11.99/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | 4GB RAM Fall Special (2025) | $13.95/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | 4GB RAM Spring Special (2025) | $13.95/年 | 🔴 缺货 |
+| `2026-12-26 07:52:32` | 1GB Valentines KVM VPS | $12.00/年 | 🔴 缺货 |
 | `2026-12-26 02:39:09` | Black Friday 12GB RAM VPS (2025) | $12.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Black Friday 8GB RAM VPS (2025) | $9.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Black Friday Megathread 1GB RAM VPS 2026 | $14.22/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Black Friday 1GB RAM VPS (2025) | $11.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Singles Day 1GB RAM Special ZP | $11.11/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Singles Day 1GB RAM Special VPSXXS | $11.11/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Singles Day 1GB RAM Special VPSJYZ30 | $11.11/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Special 1GB RAM VPSXXS | $10.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | LEB/LET 1GB RAM Special | $10.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Special 1GB RAM VPSJYZ30 | $10.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Singles Day 1GB RAM Special | $11.11/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | VPSXXS 1GB RAM Special | $11.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | Fall 1GB RAM Special | $11.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | 1GB RAM Summer Special | $11.00/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | VPSJYZ 1GB RAM Special | $11.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | ZP 1GB RAM Special | $11.99/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | 4GB RAM Fall Special (2025) | $13.95/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | 4GB RAM Spring Special (2025) | $13.95/年 | 🔴 缺货 |
-| `2026-12-26 02:39:09` | 1GB Valentines KVM VPS | $12.00/年 | 🔴 缺货 |
-| `2026-12-25 19:26:59` | Black Friday 12GB RAM VPS (2025) | $12.99/年 | 🔴 缺货 |
